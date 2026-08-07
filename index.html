@@ -71,12 +71,12 @@ nav{
   max-width:var(--maxw);margin:0 auto;padding:0 24px;
   height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;
 }
-.nav-name{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--text);white-space:nowrap}
+.nav-name{font-family:var(--serif);font-weight:600;font-size:16px;color:var(--text);white-space:nowrap}
 .nav-name:hover{text-decoration:none}
-.nav-links{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.nav-links{display:flex;gap:2px;align-items:center;flex-wrap:nowrap}
 .nav-links a{
-  color:var(--text-muted);font-size:13.5px;font-weight:500;
-  padding:6px 10px;border-radius:6px;transition:all .15s;
+  color:var(--text-muted);font-size:13px;font-weight:500;white-space:nowrap;
+  padding:6px 7px;border-radius:6px;transition:all .15s;
 }
 .nav-links a:hover{color:var(--accent);background:var(--accent-soft);text-decoration:none}
 .theme-btn{
@@ -249,7 +249,8 @@ footer{padding:32px 0;text-align:center;font-size:.85rem;color:var(--text-faint)
 @media (max-width:860px){
   .contact-grid{grid-template-columns:1fr;gap:28px}
 }
-@media (max-width:720px){
+/* below 900px the links can't sit on one line — switch to the dropdown menu */
+@media (max-width:900px){
   .nav-links{
     display:none;position:absolute;top:60px;left:0;right:0;
     flex-direction:column;align-items:stretch;gap:0;
@@ -258,6 +259,8 @@ footer{padding:32px 0;text-align:center;font-size:.85rem;color:var(--text-faint)
   .nav-links.open{display:flex}
   .nav-links a{padding:10px 8px;font-size:.95rem}
   .menu-btn{display:grid;place-items:center}
+}
+@media (max-width:720px){
   .hero-grid{flex-direction:column;align-items:center;text-align:center;gap:22px}
   .summary{text-align:left}
   .hero-meta,.cta-row{justify-content:center}
