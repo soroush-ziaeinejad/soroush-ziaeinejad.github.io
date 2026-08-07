@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soroush Ziaeinejad — PhD Candidate, Computer Science</title>
+<meta name="description" content="Soroush Ziaeinejad — PhD Candidate in Computer Science at the University of Windsor. Research in Federated Learning, Graph Neural Networks, LLMs, and NLP.">
+<meta name="author" content="Soroush Ziaeinejad">
+<link rel="canonical" href="https://soroushziaeinejad.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soroush Ziaeinejad — PhD Candidate, Computer Science">
+<meta property="og:description" content="Research in Federated Learning, Graph Neural Networks, LLMs, and NLP.">
+<meta property="og:url" content="https://soroushziaeinejad.github.io/">
+<meta property="og:image" content="https://soroushziaeinejad.github.io/profile.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#ffffff;
+  --bg-alt:#f7f8fa;
+  --text:#1a1d21;
+  --text-muted:#5a6270;
+  --text-faint:#868e9c;
+  --accent:#1f4e79;
+  --accent-soft:#e8eef5;
+  --border:#e3e6ea;
+  --shadow:0 1px 3px rgba(16,24,40,.06),0 1px 2px rgba(16,24,40,.04);
+  --radius:10px;
+  --maxw:900px;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+}
+html[data-theme="dark"]{
+  --bg:#12151a;
+  --bg-alt:#191d24;
+  --text:#e8eaed;
+  --text-muted:#a4adbb;
+  --text-faint:#7d8695;
+  --accent:#7ab3e8;
+  --accent-soft:#1c2735;
+  --border:#272c35;
+  --shadow:0 1px 3px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  transition:background .25s ease,color .25s ease;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---------- NAV ---------- */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(180%) blur(12px);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 24px;
+  height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.nav-name{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--text);white-space:nowrap}
+.nav-name:hover{text-decoration:none}
+.nav-links{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  color:var(--text-muted);font-size:13.5px;font-weight:500;
+  padding:6px 10px;border-radius:6px;transition:all .15s;
+}
+.nav-links a:hover{color:var(--accent);background:var(--accent-soft);text-decoration:none}
+.theme-btn{
+  background:none;border:1px solid var(--border);border-radius:6px;
+  width:32px;height:32px;cursor:pointer;color:var(--text-muted);
+  display:grid;place-items:center;font-size:15px;flex-shrink:0;transition:all .15s;
+}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+.menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:6px;
+  width:32px;height:32px;cursor:pointer;color:var(--text-muted);font-size:16px}
+
+/* ---------- HERO ---------- */
+header.hero{padding:64px 0 48px;border-bottom:1px solid var(--border)}
+.hero-grid{display:flex;gap:36px;align-items:flex-start}
+.avatar{
+  width:150px;height:150px;flex-shrink:0;border-radius:50%;
+  object-fit:cover;border:3px solid var(--border);background:var(--bg-alt);
+  display:grid;place-items:center;font-size:44px;color:var(--text-faint);
+  font-family:var(--serif);
+}
+h1{font-family:var(--serif);font-size:2.5rem;line-height:1.15;font-weight:600;letter-spacing:-.02em}
+.tagline{font-size:1.05rem;color:var(--text-muted);margin-top:8px;font-weight:500}
+.affil{font-size:.95rem;color:var(--text-faint);margin-top:2px}
+.summary{margin-top:18px;font-family:var(--serif);font-size:1.06rem;line-height:1.7;color:var(--text-muted);max-width:62ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:.9rem;color:var(--text-muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:9px 16px;border-radius:8px;font-size:.9rem;font-weight:500;
+  border:1px solid var(--border);color:var(--text);background:var(--bg);
+  transition:all .15s;
+}
+.btn:hover{text-decoration:none;border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+html[data-theme="dark"] .btn.primary{color:#12151a}
+.btn.primary:hover{color:#fff;opacity:.9}
+html[data-theme="dark"] .btn.primary:hover{color:#12151a}
+
+/* ---------- SECTIONS ---------- */
+section{padding:52px 0;border-bottom:1px solid var(--border)}
+section:last-of-type{border-bottom:none}
+h2{
+  font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:-.01em;
+  margin-bottom:24px;display:flex;align-items:center;gap:12px;
+}
+h2::after{content:"";flex:1;height:1px;background:var(--border)}
+h3{font-size:1.02rem;font-weight:600;line-height:1.4}
+.sub{color:var(--text-muted);font-size:.93rem}
+
+/* interest / skill chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  background:var(--accent-soft);color:var(--accent);
+  padding:5px 12px;border-radius:20px;font-size:.85rem;font-weight:500;
+}
+.chip.plain{background:var(--bg-alt);color:var(--text-muted);border:1px solid var(--border)}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--border)}
+.entry{position:relative;padding-bottom:32px}
+.entry:last-child{padding-bottom:0}
+.entry::before{
+  content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;
+  border-radius:50%;background:var(--bg);border:2.5px solid var(--accent);
+}
+.entry-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.date{font-size:.83rem;color:var(--text-faint);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry ul{margin-top:10px;padding-left:18px}
+.entry li{margin-bottom:7px;color:var(--text-muted);font-size:.95rem}
+.entry li strong{color:var(--text);font-weight:600}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{
+  background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px;transition:all .18s;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card h3{margin-bottom:6px}
+.card p{font-size:.92rem;color:var(--text-muted);margin-bottom:12px}
+
+/* publications */
+.pub-group{margin-bottom:26px}
+.pub-group:last-child{margin-bottom:0}
+.pub-label{
+  font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;
+  color:var(--accent);font-weight:700;margin-bottom:12px;
+}
+.pub{
+  display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--border);
+  font-family:var(--serif);font-size:.98rem;line-height:1.6;
+}
+.pub:first-of-type{border-top:none;padding-top:0}
+.pub-year{
+  font-family:var(--sans);font-size:.8rem;font-weight:700;color:var(--text-faint);
+  min-width:38px;padding-top:3px;font-variant-numeric:tabular-nums;
+}
+.pub em{color:var(--text-muted)}
+.pub .me{font-weight:600;color:var(--text)}
+.venue-tag{
+  display:inline-block;font-family:var(--sans);font-size:.7rem;font-weight:700;
+  background:var(--accent-soft);color:var(--accent);padding:2px 7px;border-radius:4px;
+  margin-left:6px;vertical-align:1px;letter-spacing:.03em;
+}
+
+/* skills */
+.skill-row{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--border);align-items:start}
+.skill-row:first-child{border-top:none}
+.skill-cat{font-size:.84rem;font-weight:700;color:var(--text);text-transform:uppercase;letter-spacing:.05em;padding-top:4px}
+
+/* teaching */
+.teach-block{margin-bottom:24px}
+.teach-block:last-child{margin-bottom:0}
+.teach-head{font-weight:600;font-size:.98rem;margin-bottom:4px}
+.teach-meta{font-size:.83rem;color:var(--text-faint);margin-bottom:10px}
+.course{
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  padding:8px 12px;border-radius:6px;font-size:.92rem;
+}
+.course:nth-child(odd){background:var(--bg-alt)}
+.course span:last-child{color:var(--text-faint);font-size:.83rem;white-space:nowrap}
+
+/* awards */
+.award{
+  display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--border);
+}
+.award:first-child{border-top:none}
+.award-icon{color:var(--accent);flex-shrink:0;font-size:1rem;line-height:1.6}
+.award-text{font-size:.95rem;color:var(--text-muted)}
+.award-text strong{color:var(--text)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}
+.contact-list{display:flex;flex-direction:column;gap:12px}
+.contact-list a,.contact-list span{display:flex;gap:10px;align-items:center;font-size:.95rem;color:var(--text-muted)}
+.contact-list a:hover{color:var(--accent)}
+.ci{color:var(--accent);flex-shrink:0}
+form{display:flex;flex-direction:column;gap:12px}
+label{font-size:.83rem;font-weight:600;color:var(--text-muted);margin-bottom:-6px}
+input,textarea{
+  font-family:var(--sans);font-size:.93rem;padding:10px 12px;
+  border:1px solid var(--border);border-radius:8px;
+  background:var(--bg);color:var(--text);width:100%;
+}
+input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+textarea{resize:vertical;min-height:110px}
+button[type=submit]{
+  background:var(--accent);color:#fff;border:none;border-radius:8px;
+  padding:11px 20px;font-size:.93rem;font-weight:600;font-family:var(--sans);
+  cursor:pointer;transition:opacity .15s;align-self:flex-start;
+}
+html[data-theme="dark"] button[type=submit]{color:#12151a}
+button[type=submit]:hover{opacity:.88}
+.form-note{font-size:.8rem;color:var(--text-faint)}
+
+footer{padding:32px 0;text-align:center;font-size:.85rem;color:var(--text-faint);border-top:1px solid var(--border)}
+.footer-links{display:flex;gap:16px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:860px){
+  .contact-grid{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:720px){
+  .nav-links{
+    display:none;position:absolute;top:60px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--border);padding:8px 16px 14px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:10px 8px;font-size:.95rem}
+  .menu-btn{display:grid;place-items:center}
+  .hero-grid{flex-direction:column;align-items:center;text-align:center;gap:22px}
+  .summary{text-align:left}
+  .hero-meta,.cta-row{justify-content:center}
+  h1{font-size:2rem}
+  header.hero{padding:40px 0 36px}
+  section{padding:42px 0}
+  .skill-row{grid-template-columns:1fr;gap:8px}
+  .avatar{width:120px;height:120px}
+}
+@media print{
+  nav,.theme-btn,.menu-btn,form,.cta-row{display:none}
+  body{font-size:11pt}
+  section{padding:16px 0;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#top" class="nav-name">Soroush Ziaeinejad</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <img class="avatar" src="profile.jpg" alt="Soroush Ziaeinejad"
+         onerror="this.outerHTML='&lt;div class=\'avatar\'&gt;SZ&lt;/div&gt;'">
+    <div>
+      <h1>Soroush Ziaeinejad</h1>
+      <p class="tagline">PhD Candidate &amp; Research Assistant in Computer Science</p>
+      <p class="affil">School of Computer Science, University of Windsor</p>
+      <p class="summary">
+        I work on <strong>federated learning</strong> — specifically context-aware client selection and
+        collaboration strategies for heterogeneous, non-IID environments. My broader research spans
+        large language models, graph neural networks, and distributed machine learning, with published work in
+        <em>Information Fusion</em> (Elsevier), <em>ACM CIKM</em>, and <em>ICMHI</em>. Cross-domain AI experience
+        across NLP, computer vision, and social network analysis.
+      </p>
+      <div class="hero-meta">
+        <span>📍 Windsor, Ontario, Canada</span>
+        <span>🎓 PhD expected Aug 2026</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="SoroushZiaeinejad_CV.pdf" download>↓ Download CV</a>
+        <a class="btn" href="mailto:soroushziaeinejad@gmail.com">✉ Email</a>
+        <a class="btn" href="https://linkedin.com/in/soroush-ziaeinejad" target="_blank" rel="noopener">in LinkedIn</a>
+        <a class="btn" href="https://github.com/soroush-ziaeinejad" target="_blank" rel="noopener">⌨ GitHub</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=Ei2J0hEAAAAJ&amp;hl=en" target="_blank" rel="noopener">🎓 Google Scholar</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============ INTERESTS ============ -->
+<section class="reveal" id="interests">
+  <h2>Research Interests</h2>
+  <div class="chips">
+    <span class="chip">Large Language Models</span>
+    <span class="chip">Natural Language Processing</span>
+    <span class="chip">Reinforcement Learning</span>
+    <span class="chip">Federated Learning</span>
+    <span class="chip">Deep Learning</span>
+    <span class="chip">Graph Neural Networks</span>
+    <span class="chip">Distributed AI Systems</span>
+    <span class="chip">Privacy-Preserving AI</span>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="reveal" id="research">
+  <h2>Experience</h2>
+  <div class="timeline">
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Research Assistant (PhD) · School of Computer Science, University of Windsor</h3>
+        <span class="date">Sep 2021 – Present</span>
+      </div>
+      <ul>
+        <li>Designed and implemented context-aware client selection and collaboration algorithms for <strong>Federated Learning</strong>, targeting heterogeneous environments and non-IID data distributions.</li>
+        <li>Built scalable FL training and evaluation pipelines using <strong>Flower (flwr)</strong>, <strong>PyTorch</strong>, and <strong>HuggingFace</strong> for distributed multi-client experimentation.</li>
+        <li>Conducted systematic experiments evaluating FL aggregation strategies, convergence behavior, and fairness across varied data-heterogeneity settings.</li>
+        <li>Published a survey in <strong>Information Fusion</strong> (Elsevier) synthesizing the FL literature and advancing context-aware collaboration strategies.</li>
+        <li>Developed <strong>SEERa</strong> — an open-source Python framework for future community prediction in dynamic social networks via temporal Graph Neural Networks.</li>
+        <li>Developed <strong>NeuCG</strong> (Neural Computational Geometry) — investigating computer vision and deep neural networks for solving computational geometry problems.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Machine Learning Engineer · Chamrosh Tech</h3>
+        <span class="date">2019 – 2021</span>
+      </div>
+      <ul>
+        <li>Joined the early-stage startup as the <strong>first AI/ML engineer</strong> to develop the foundational AI system for an authentication platform for handwoven Persian rugs (<strong>patent pending</strong>).</li>
+        <li>Designed and implemented an end-to-end computer-vision pipeline using image-to-image translation to generate unique digital signatures for rugs from textile imagery.</li>
+        <li>Contributed to AI system architecture, model selection, and integration within the broader authentication framework.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Research Assistant (MSc) · Image Processing &amp; Pattern Recognition Lab, Amirkabir University of Technology</h3>
+        <span class="date">2016 – 2019</span>
+      </div>
+      <ul>
+        <li><strong>MSc Thesis — Multiple Event Detection in Surveillance Videos:</strong> combined sparse representation with deep CNNs for multi-class event detection (fire, car crashes, fights, robberies) in real-world surveillance video streams.</li>
+        <li>Investigated <strong>GAN-based anomaly detection</strong> with transfer learning to improve performance under limited labeled data.</li>
+        <li><strong>Crowd Counting</strong> — built a computer-vision pipeline for public-safety monitoring of dense crowd scenes.</li>
+        <li><strong>Artificial Poet</strong> — designed a neural language model for Persian poetic text generation.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="reveal" id="projects">
+  <h2>Selected Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>SEERa</h3>
+      <p>Open-source Python framework for future community prediction in dynamic social networks using temporal Graph Neural Networks. Published at ACM CIKM 2022 and winner of the University of Windsor Demo Day.</p>
+      <div class="chips">
+        <span class="chip plain">PyG-Temporal</span><span class="chip plain">GNN</span><span class="chip plain">Python</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Context-Aware Federated Learning</h3>
+      <p>Client selection and collaboration strategies for FL under heterogeneous, non-IID data. Includes a curriculum-driven selection approach and a medical-imaging application evaluated at ICMHI 2026.</p>
+      <div class="chips">
+        <span class="chip plain">Flower</span><span class="chip plain">PyTorch</span><span class="chip plain">Privacy</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>NeuCG — Neural Computational Geometry</h3>
+      <p>Research project investigating whether computer vision and deep neural networks can solve classical computational geometry problems.</p>
+      <div class="chips">
+        <span class="chip plain">Computer Vision</span><span class="chip plain">Deep Learning</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Rug Authentication System</h3>
+      <p>End-to-end computer-vision pipeline generating unique digital signatures for handwoven Persian rugs via image-to-image translation. Patent pending.</p>
+      <div class="chips">
+        <span class="chip plain">Image-to-Image</span><span class="chip plain">OpenCV</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Multiple Event Detection in Surveillance Video</h3>
+      <p>Sparse representation combined with deep CNNs for detecting fire, car crashes, street fights, and robberies in real-world urban surveillance streams.</p>
+      <div class="chips">
+        <span class="chip plain">Sparse Coding</span><span class="chip plain">CNN</span><span class="chip plain">GAN</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Artificial Poet</h3>
+      <p>Neural language model for Persian poetic text generation — an early exploration of generative sequence modeling for low-resource creative text.</p>
+      <div class="chips">
+        <span class="chip plain">NLP</span><span class="chip plain">Language Modeling</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section class="reveal" id="publications">
+  <h2>Publications</h2>
+
+  <div class="pub-group">
+    <div class="pub-label">Journal</div>
+    <div class="pub">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="me">S. Ziaeinejad</span>, S. Samet. “Federated Learning with Context-Aware Client Collaboration:
+        Challenges, Advances, and Open Problems.” <em>Information Fusion</em>, Elsevier.
+        <span class="venue-tag">IF · Elsevier</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-group">
+    <div class="pub-label">Conference</div>
+    <div class="pub">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="me">S. Ziaeinejad</span>, S. Samet. “Context-Aware Client Selection in Federated Learning for
+        Heterogeneous Medical Imaging.” <em>ICMHI — International Conference on Medical and Health Informatics</em>.
+        <span class="venue-tag">ICMHI</span>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="pub-year">2022</div>
+      <div>
+        <span class="me">S. Ziaeinejad</span>, S. Samet, H. Fani. “SEERa: A Framework for Community Prediction.”
+        <em>CIKM — Conference on Information and Knowledge Management</em>, ACM, Atlanta, GA, USA.
+        <span class="venue-tag">ACM CIKM</span>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="pub-year">2019</div>
+      <div>
+        A. Atghaei, <span class="me">S. Ziaeinejad</span>, M. Rahmati. “Abnormal event detection in urban surveillance
+        videos using GAN and transfer learning.” <em>Smart Tehran Conference</em>, Tehran, Iran.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="reveal" id="education">
+  <h2>Education</h2>
+  <div class="timeline">
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Ph.D., Computer Science · University of Windsor</h3>
+        <span class="date">Sep 2021 – Aug 2026 (expected)</span>
+      </div>
+      <p class="sub">Windsor, Ontario, Canada · Advisor: Dr. Saeed Samet</p>
+      <ul>
+        <li><strong>Dissertation:</strong> Context-aware client collaboration strategies in Federated Learning under heterogeneous and non-IID data settings.</li>
+        <li><strong>Research domains:</strong> Federated Learning, Graph Neural Networks, NLP, Social Network Analysis, Information Retrieval.</li>
+        <li><strong>Seminars:</strong> “An Introduction to SEERa — a Python-based Framework for Community Prediction in Social Networks”; “A Curriculum-Driven Approach to Client Selection in Federated Learning”.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>M.Sc., Artificial Intelligence and Robotics · Amirkabir University of Technology (AUT)</h3>
+        <span class="date">2016 – 2019</span>
+      </div>
+      <p class="sub">Tehran, Iran · Advisor: Dr. Mohammad Rahmati</p>
+      <ul>
+        <li><strong>Thesis:</strong> Multiple Event Detection in Surveillance Videos Using Sparse Representation.</li>
+        <li><strong>Focus:</strong> Detection of safety-critical events (fire, car crash, street fight, robbery) in urban surveillance video using sparse representation and deep neural networks.</li>
+        <li><strong>Seminar:</strong> Sparse Coding and Its Applications.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>B.Sc., Computer Software Engineering · Iran University of Science and Technology (IUST)</h3>
+        <span class="date">2012 – 2016</span>
+      </div>
+      <p class="sub">Tehran, Iran · Advisor: Dr. Saeed Parsa</p>
+      <ul>
+        <li><strong>Thesis:</strong> Integration of Static and Dynamic Analyses of Java Code Faults.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="reveal" id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="skill-row">
+    <div class="skill-cat">AI / ML</div>
+    <div class="chips">
+      <span class="chip plain">PyTorch</span><span class="chip plain">TensorFlow</span><span class="chip plain">Keras</span>
+      <span class="chip plain">Hugging Face</span><span class="chip plain">scikit-learn</span><span class="chip plain">OpenCV</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Federated Learning</div>
+    <div class="chips">
+      <span class="chip plain">Flower (flwr)</span><span class="chip plain">TensorFlow Federated</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Graph / GNN</div>
+    <div class="chips">
+      <span class="chip plain">PyTorch Geometric (PyG)</span><span class="chip plain">PyG-Temporal</span><span class="chip plain">DGL</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">NLP</div>
+    <div class="chips">
+      <span class="chip plain">HF Transformers</span><span class="chip plain">LLM training &amp; fine-tuning</span>
+      <span class="chip plain">NLTK</span><span class="chip plain">spaCy</span><span class="chip plain">LDA / BERTopic</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Programming</div>
+    <div class="chips">
+      <span class="chip plain">Python <em>(primary)</em></span><span class="chip plain">Java</span>
+      <span class="chip plain">C / C++ / C#</span><span class="chip plain">MATLAB</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Cloud &amp; Infra</div>
+    <div class="chips">
+      <span class="chip plain">Docker</span><span class="chip plain">AWS</span><span class="chip plain">Azure</span><span class="chip plain">Git</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Data Science</div>
+    <div class="chips">
+      <span class="chip plain">Pandas</span><span class="chip plain">NumPy</span><span class="chip plain">Matplotlib</span><span class="chip plain">SciPy</span>
+    </div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-cat">Databases</div>
+    <div class="chips">
+      <span class="chip plain">SQL</span><span class="chip plain">PostgreSQL</span><span class="chip plain">MongoDB</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section class="reveal" id="teaching">
+  <h2>Teaching</h2>
+
+  <div class="teach-block">
+    <div class="teach-head">University of Windsor — Graduate Teaching Assistant (PhD)</div>
+    <div class="teach-meta">2021 – Present · 15 semesters</div>
+    <div class="course"><span>Internet Applications and Distributed Systems</span><span>Fall 2025, Winter 2026, Summer 2026</span></div>
+    <div class="course"><span>Information Security for IT</span><span>Fall 2024</span></div>
+    <div class="course"><span>Deep Learning and Neural Networks</span><span>Summer 2024</span></div>
+    <div class="course"><span>Advanced Systems Programming</span><span>Winter 2024</span></div>
+    <div class="course"><span>Systems Programming</span><span>Summer 2023, Fall 2023</span></div>
+    <div class="course"><span>Computer Languages, Grammars, and Translators (Compilers)</span><span>Winter 2023</span></div>
+    <div class="course"><span>Database Management Systems</span><span>Fall 2022</span></div>
+    <div class="course"><span>Introduction to Algorithms and Programming II</span><span>Summer 2022</span></div>
+    <div class="course"><span>Theoretical Foundations in Computer Science</span><span>Winter 2022</span></div>
+    <div class="course"><span>Advanced Software Engineering Topics</span><span>Fall 2021</span></div>
+  </div>
+
+  <div class="teach-block">
+    <div class="teach-head">Amirkabir University of Technology (AUT) — Graduate TA (MSc)</div>
+    <div class="teach-meta">2016 – 2019</div>
+    <div class="course"><span>Digital Image Processing</span><span>Spring 2019</span></div>
+  </div>
+
+  <div class="teach-block">
+    <div class="teach-head">Iran University of Science and Technology (IUST) — Volunteer TA (BSc)</div>
+    <div class="teach-meta">2012 – 2016 · 5 courses</div>
+    <div class="course"><span>Advanced Programming</span><span>Fall 2015</span></div>
+    <div class="course"><span>Languages Theory and Automata</span><span>Spring 2015, Fall 2015</span></div>
+    <div class="course"><span>Database Laboratory</span><span>Spring 2015</span></div>
+    <div class="course"><span>Data Structures and Algorithms</span><span>Fall 2014, Spring 2015</span></div>
+  </div>
+</section>
+
+<!-- ============ MENTORING & SERVICE ============ -->
+<section class="reveal" id="mentoring">
+  <h2>Mentoring, Workshops &amp; Service</h2>
+  <div class="timeline">
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Mentor — Agentic AI Challenge · JLR Hackathon, University of Windsor × Jaguar Land Rover</h3>
+        <span class="date">2024 – 2025</span>
+      </div>
+      <ul>
+        <li>Mentored student teams in an industry–academia hackathon focused on <strong>Agentic AI</strong> system design.</li>
+        <li>Provided technical guidance on AI architectures, LLM integration, and agentic reasoning frameworks in collaboration with JLR engineers.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Research Project Mentor (RPM) — Technical Workshops · University of Windsor</h3>
+        <span class="date">Jan 2023 – May 2025</span>
+      </div>
+      <p class="sub">Recurring workshops delivered each semester to graduate and undergraduate students:</p>
+      <ul>
+        <li>Introduction to Natural Language Processing (NLP)</li>
+        <li>Python Programming for Topic Modeling: NLP Techniques for Data Analysis</li>
+        <li>NLP for Recommender Systems: Personalized Content and Product Recommendations</li>
+        <li>NLP and Social Networks: Exploring Social Network Analysis (SNA)</li>
+        <li>Machine Learning and Neural Networks using PyTorch</li>
+        <li>Graph Neural Networks using PyTorch Geometric (PyG)</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Academic Service</h3>
+      </div>
+      <ul>
+        <li><strong>Mentor</strong> — leading a student team for the course topic “Project Management: Techniques and Tools”.</li>
+        <li><strong>Organizer</strong> — Smart Tehran Conference, Tehran Municipality ICT Organization (2019).</li>
+        <li><strong>Organizer</strong> — ACM Programming Contest, School of Computer Engineering, IUST (2015).</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ AWARDS ============ -->
+<section class="reveal" id="awards">
+  <h2>Awards &amp; Honors</h2>
+  <div class="award"><span class="award-icon">★</span><span class="award-text"><strong>Demo Day Winner</strong> — Best Research Project for SEERa, University of Windsor (2023).</span></div>
+  <div class="award"><span class="award-icon">★</span><span class="award-text"><strong>Ranked 9th (Top 1%)</strong> — National PhD Entrance Exam, Iran (2019).</span></div>
+  <div class="award"><span class="award-icon">★</span><span class="award-text"><strong>Ranked 5th among 60+ teams</strong> — Data Mining Contest, AUT × Alibaba flight booking system (2019).</span></div>
+  <div class="award"><span class="award-icon">★</span><span class="award-text"><strong>Ranked 71st (Top 0.25%)</strong> — National MSc Entrance Exam, Iran (2016).</span></div>
+  <div class="award"><span class="award-icon">★</span><span class="award-text"><strong>Ranked 1st among 25 teams</strong> — ACM Programming Contest, IUST (2014).</span></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="reveal" id="contact">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div>
+      <p class="sub" style="margin-bottom:18px">
+        I'm open to research collaborations and to industry and academic opportunities in
+        machine learning. Feel free to reach out.
+      </p>
+      <div class="contact-list">
+        <a href="mailto:soroushziaeinejad@gmail.com"><span class="ci">✉</span> soroushziaeinejad@gmail.com</a>
+        <a href="mailto:ziaeines@uwindsor.ca"><span class="ci">✉</span> ziaeines@uwindsor.ca</a>
+        <a href="tel:+12262467395"><span class="ci">☎</span> +1 226-246-7395</a>
+        <span><span class="ci">📍</span> Windsor, Ontario, Canada</span>
+        <a href="https://linkedin.com/in/soroush-ziaeinejad" target="_blank" rel="noopener"><span class="ci">in</span> linkedin.com/in/soroush-ziaeinejad</a>
+        <a href="https://github.com/soroush-ziaeinejad" target="_blank" rel="noopener"><span class="ci">⌨</span> github.com/soroush-ziaeinejad</a>
+        <a href="https://scholar.google.com/citations?user=Ei2J0hEAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="ci">🎓</span> Google Scholar</a>
+        <a href="SoroushZiaeinejad_CV.pdf" download><span class="ci">↓</span> Download full CV (PDF)</a>
+      </div>
+    </div>
+
+    <form action="https://formspree.io/f/mgawoewn" method="POST">
+      <label for="cname">Name</label>
+      <input id="cname" type="text" name="name" required placeholder="Your name">
+      <label for="cemail">Email</label>
+      <input id="cemail" type="email" name="email" required placeholder="you@example.com">
+      <label for="cmsg">Message</label>
+      <textarea id="cmsg" name="message" required placeholder="Your message…"></textarea>
+      <button type="submit">Send message</button>
+      <p class="form-note">Powered by Formspree — no server required.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="mailto:soroushziaeinejad@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/soroush-ziaeinejad" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/soroush-ziaeinejad" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=Ei2J0hEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+      <a href="SoroushZiaeinejad_CV.pdf" download>CV</a>
+    </div>
+    <p>© <span id="yr"></span> Soroush Ziaeinejad</p>
+  </div>
+</footer>
+
+<script>
+// ---- theme ----
+var root=document.documentElement;
+var saved=localStorage.getItem('theme');
+if(saved){root.setAttribute('data-theme',saved);}
+else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){root.setAttribute('data-theme','dark');}
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+  root.setAttribute('data-theme',next);
+  localStorage.setItem('theme',next);
+});
+
+// ---- mobile menu ----
+var nl=document.getElementById('navLinks');
+document.getElementById('menuBtn').addEventListener('click',function(){nl.classList.toggle('open');});
+nl.addEventListener('click',function(e){if(e.target.tagName==='A')nl.classList.remove('open');});
+
+// ---- reveal on scroll ----
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:0.06,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+}else{
+  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+}
+
+// ---- year ----
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
